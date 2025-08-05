@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhishek - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <header class="header">
+        <div class="logo">Abhishek</div>
+        <nav class="navbar">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Hamburger Button -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </header>
+
+      <!-- Sidebar Menu -->
+      <div class="sidebar" id="sidebar">
+        <nav class="sidebar-nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <!-- Overlay -->
+      <div class="overlay" id="overlay"></div>
+
+      <div class="hero-content">
+        <h1>Hi, I'm Abhishek</h1>
+        <p>A Front-End Developer crafting stunning web experiences</p>
+        <a href="#projects" class="hero-btn">View My Work</a>
+      </div>
+    </section>
+
+    <!-- =-----------------------------------------------------------------------------------------About me section --------------------------------------------------------------------- -->
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-heading">About Me</h2>
+        <p class="section-subtitle">
+          Let’s connect over clean code and creative ideas.
+        </p>
+
+        <div class="about-content">
+          <p>
+            Hey there 👋 I’m Abhishek, a passionate
+            <span class="highlight">Frontend Web Developer</span> and final-year
+            CSE student from PIET, Panipat. I bring digital ideas to life using
+            clean code, creative UI, and a deep love for building stuff that
+            actually makes a difference.
+          </p>
+
+          <p>
+            I specialize in
+            <span class="highlight"
+              >React.js, Next.js, Tailwind CSS, and JavaScript</span
+            >, but my journey doesn’t stop at just screens and syntax. Whether
+            it’s building task management platforms like
+            <strong>WorkWave</strong>, med-tech tools like
+            <strong>MediBot</strong>, or social impact projects like
+            <strong>iSatark</strong> — I believe in building with purpose.
+          </p>
+
+          <p>
+            Right now, I’m crafting my dream venture —
+            <span class="highlight">CodeSync Studio</span> — where creativity,
+            code, and community collide. I thrive on solving real-world problems
+            and constantly push myself to learn, experiment, and ship projects
+            that matter.
+          </p>
+
+          <p>
+            🚀 <strong class="highlight">What I Do</strong><br />
+            ✨ Design responsive, user-first interfaces<br />
+            ⚛️ Build web apps using React.js & modern JavaScript<br />
+            🧠 Implement smart features with APIs, WebRTC, Socket.IO, and
+            more<br />
+            📱 Optimize UI for performance, accessibility, and mobile-first
+            users<br />
+            🧩 Collaborate, brainstorm, and bring ideas to life
+          </p>
+
+          <p>
+            📌 <strong class="highlight">Quick Stats</strong><br />
+            💼 4+ Years of Development Experience<br />
+            💻 15+ Projects Completed<br />
+            🧰 Technologies Mastered: React, Next.js, Tailwind CSS, MongoDB,
+            Node.js, WebRTC, Twilio
+          </p>
+
+          <p>
+            Wanna see what I’ve built?<br />
+            Scroll down or hit the
+            <span class="highlight">Projects</span> section 🚀 <br />
+            Let’s connect and turn ideas into impact!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------- ---  Skills Section ----------------------------------------------------------------------------------->
+    <section class="skills-section" id="skills">
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-grid">
+        <!-- Skill Item -->
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+            alt="HTML5"
+          />
+          <h3>HTML5</h3>
+          <p>Semantic structure, forms, media, SEO-friendly markup.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+            alt="CSS3"
+          />
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations, and responsive layouts.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+            alt="JavaScript"
+          />
+          <h3>JavaScript</h3>
+          <p>ES6+, DOM manipulation, async programming, APIs.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+            alt="React.js"
+          />
+          <h3>React.js</h3>
+          <p>Component-based UI, Hooks, Redux, performance optimization.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+            alt="Next.js"
+          />
+          <h3>Next.js</h3>
+          <p>SSR, SSG, API Routes, routing, and SEO optimization.</p>
+        </div>
+
+        <div class="skill-card">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            x="0px"
+            y="0px"
+            width="60"
+            height="60"
+            viewBox="0 0 48 48"
+          >
+            <path
+              fill="#00acc1"
+              d="M24,9.604c-6.4,0-10.4,3.199-12,9.597c2.4-3.199,5.2-4.398,8.4-3.599 c1.826,0.456,3.131,1.781,4.576,3.247C27.328,21.236,30.051,24,36,24c6.4,0,10.4-3.199,12-9.598c-2.4,3.199-5.2,4.399-8.4,3.6 c-1.825-0.456-3.13-1.781-4.575-3.247C32.672,12.367,29.948,9.604,24,9.604L24,9.604z M12,24c-6.4,0-10.4,3.199-12,9.598 c2.4-3.199,5.2-4.399,8.4-3.599c1.825,0.457,3.13,1.781,4.575,3.246c2.353,2.388,5.077,5.152,11.025,5.152 c6.4,0,10.4-3.199,12-9.598c-2.4,3.199-5.2,4.399-8.4,3.599c-1.826-0.456-3.131-1.781-4.576-3.246C20.672,26.764,17.949,24,12,24 L12,24z"
+            ></path>
+          </svg>
+          <h3>Tailwind CSS</h3>
+          <p>
+            Utility-first styling, responsive design, and theme consistency.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+            alt="Node.js"
+          />
+          <h3>Node.js</h3>
+          <p>Backend logic, Express.js, REST APIs, middleware.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+            alt="MongoDB"
+          />
+          <h3>MongoDB</h3>
+          <p>NoSQL DB, CRUD operations, Mongoose, data modeling.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg"
+            alt="Socket.IO"
+          />
+          <h3>Socket.IO</h3>
+          <p>Real-time chat, signaling for WebRTC, event-based architecture.</p>
+        </div>
+
+        <div class="skill-card">
+          <img
+            src="https://www.vectorlogo.zone/logos/twilio/twilio-ar21.svg"
+            alt="Twilio"
+          />
+          <h3>Twilio</h3>
+          <p>SMS, video & voice APIs for real-time communication.</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="./images/webrtc-svgrepo-com.png" alt="WebRTC" />
+          <h3>WebRTC</h3>
+          <p>Peer-to-peer video/audio streaming, real-time meetings.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------------------------- My Projects Section ---------------------------------------------------------------- -->
+    <section class="projects-section" id="projects">
+      <h2 class="section-heading">My Projects</h2>
+      <div class="project-slider-wrapper">
+        <div class="project-slider" id="projectSlider">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop&crop=center"
+              alt="WorkWave"
+            />
+            <h3>WorkWave</h3>
+            <p>
+              Task manager built with MERN & Redux for seamless team
+              collaboration. Task Management System for Teams with role-based
+              access, task updates, and reviews
+            </p>
+            <div class="btns">
+              <a href="#" class="btn live">Live</a>
+              <a href="#" class="btn code">Code</a>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&h=400&fit=crop&crop=center"
+              alt="Abhishek Portfolio"
+            />
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              Responsive website showcasing development journey with smooth
+              animations and modern design. Showcasing skills, projects, and
+              contact information.
+            </p>
+            <div class="btns">
+              <a href="#" class="btn live">Live</a>
+              <a href="#" class="btn code">Code</a>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=600&h=400&fit=crop&crop=center"
+              alt="iSatark"
+            />
+            <h3>iSatark</h3>
+            <p>
+              A digital tool for victims to report harassment — powerful & safe.
+              An anti-harassment platform for digital & physical victims with AI
+              chatbot support and real-time assistance.
+            </p>
+            <div class="btns">
+              <a href="#" class="btn live">Live</a>
+              <a href="#" class="btn code">Code</a>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&h=400&fit=crop&crop=center"
+              alt="Chitaksha"
+            />
+            <h3>Chitaksha Cloud</h3>
+            <p>
+              A health-tech platform for online doctor-patient video
+              consultation with ZEGOCLOUD integration. Doctor-patient portal
+              with video call, prescription & bookings.
+            </p>
+            <div class="btns">
+              <a href="#" class="btn live">Live</a>
+              <a href="#" class="btn code">Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ----------------------------------------------------------------------------- CONTACT SECTION ----------------------------------------------------------------------------- -->
+    <section class="contact-section" id="contact">
+      <h2 class="section-heading">Contact Me</h2>
+      <div class="contact-container">
+        <!-- Left Side -->
+        <div class="contact-info">
+          <iframe class="contact-map" src="https://maps.google.com/maps?q=delhi&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+
+          <div class="info-box">
+            <h3>Address</h3>
+            <p>D384, Sec 32, Model Town, Faridabad, HR</p>
+            <h3>Phone</h3>
+            <p>+91-82897933731</p>
+            <h3>Email</h3>
+            <p>abhi82shek87@gmail.com</p>
+          </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="contact-form">
+          <h2>Send Message</h2>
+          <form>
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email" required />
+            <textarea
+              rows="4"
+              placeholder="Type your message..."
+              required
+            ></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------- footer section ----------------------------------------------------------------------------------------- -->
+    <footer class="custom-footer" >
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>All Links</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column subscribe">
+          <h3>Subscribe</h3>
+          <input type="text" placeholder="Your email..." />
+          <button>Subscribe</button>
+          <p>Get updates, trends & code vibes.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-branding">
+          <img
+            src="https://img.icons8.com/ios-filled/50/ffffff/layers.png"
+            alt="Logo"
+          />
+          <span>© 2025 Abhishek. All rights reserved.</span>
+        </div>
+        <div class="footer-socials">
+          <a href="#"
+            ><img
+              src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook.png"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://img.icons8.com/ios-glyphs/30/ffffff/twitter--v1.png"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png"
+          /></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
